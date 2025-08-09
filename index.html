@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bữa tiệc rừng xanh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bữa tiệc rừng xanh</h1>
+    <p>Kéo món ăn xuống con vật phù hợp 🐒🐻🐘🐯🦌 Trẻ em 3-5 tuổi</p>
+    <div id="score">Điểm: <span id="scoreValue">0</span> | Lượt: <span id="attemptsValue">0</span></div>
+    <button onclick="resetGame()">Chơi lại</button>
+
+    <div class="container">
+        <div class="foods">
+            <img src="banana.png" class="food" data-animal="monkey">
+            <img src="honey.png" class="food" data-animal="bear">
+            <img src="leaf.png" class="food" data-animal="elephant">
+            <img src="meat.png" class="food" data-animal="tiger">
+            <img src="grass.png" class="food" data-animal="deer">
+        </div>
+        <div class="animals">
+            <div class="animal" data-animal="monkey"><img src="monkey.png"></div>
+            <div class="animal" data-animal="bear"><img src="bear.png"></div>
+            <div class="animal" data-animal="elephant"><img src="elephant.png"></div>
+            <div class="animal" data-animal="tiger"><img src="tiger.png"></div>
+            <div class="animal" data-animal="deer"><img src="deer.png"></div>
+        </div>
+    </div>
+
+    <audio id="correctSound" src="correct.mp3"></audio>
+    <audio id="wrongSound" src="wrong.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
